@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artesanías · Conservación Productiva</title>
+<meta name="description" content="Tejidos de palma y karawata de los pueblos Weenhayek y Guaraní: el bosque en pie que genera ingresos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+        <path d="M14 25V11M14 13c-2.4-.8-5-2.4-5-5.6C12.4 7.4 14 9 14 11.6M14 13c2.4-.8 5-2.4 5-5.6C15.6 7.4 14 9 14 11.6M14 18.5c-2-.7-4.2-2.1-4.2-4.7 2.7 0 4.2 1.3 4.2 3.5M14 18.5c2-.7 4.2-2.1 4.2-4.7-2.7 0-4.2 1.3-4.2 3.5"/>
+      </svg>
+      Conservación Productiva
+    </a>
+    <button class="nav-toggle" aria-label="Menú" onclick="document.getElementById('menu').classList.toggle('open')">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="nav-links" id="menu">
+      <a href="index.html">Inicio</a>
+      <a href="ganaderia.html">Ganadería</a>
+      <a href="apicultura.html">Apicultura</a>
+      <a href="artesanias.html" class="active">Artesanías</a>
+    </div>
+  </div>
+</nav>
+
+<section class="sub-head">
+  <div class="wrap">
+    <a class="crumb" href="index.html">← Conservación Productiva</a>
+    <p class="num">Apartado 03</p>
+    <h1>Artesanías</h1>
+    <p class="lead">Tejidos con palma y karawata de los pueblos Weenhayek y Guaraní: la demostración más antigua de que el bosque se sostiene en pie y genera ingresos.</p>
+    <div class="sub-hero-img reveal">
+      <img src="https://images.unsplash.com/photo-1632574231053-2dda4c5774eb?auto=format&fit=crop&w=1400&q=80" alt="Tejido de fibra natural">
+    </div>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap narrow">
+    <div class="block reveal">
+      <p class="lead">Durante generaciones, estas comunidades han aprovechado fibras naturales respetando los ciclos de regeneración de las plantas, sin agotar el recurso. Son la prueba más antigua de que el monte puede sostenerse en pie y generar ingresos al mismo tiempo.</p>
+    </div>
+
+    <div class="block reveal">
+      <h2>Cuando conservar deja de ser un sacrificio</h2>
+      <p>Cuando estas artesanías acceden a mercados diferenciados, ocurre algo estratégicamente importante: conservar el bosque deja de ser un sacrificio económico y se convierte en una <strong>condición de rentabilidad</strong>.</p>
+    </div>
+
+    <div class="block reveal">
+      <p class="pull">La pieza artesanal vale porque viene del monte, y el monte vale porque produce la fibra.</p>
+    </div>
+
+    <div class="block reveal">
+      <div class="highlight">
+        <span class="eyebrow">Economía de las mujeres artesanas</span>
+        <h3>El bosque como único capital disponible</h3>
+        <p>Esta cadena de valor fortalece especialmente la economía de las mujeres artesanas, generando autonomía e ingresos en comunidades donde el bosque es el único capital disponible. Proteger el monte y sostener estos ingresos son, en la práctica, el mismo objetivo.</p>
+      </div>
+    </div>
+  </div>
+</article>
+
+<nav class="pager">
+  <div class="wrap">
+    <a class="prev" href="apicultura.html"><span>Anterior</span><strong>← Apicultura</strong></a>
+    <a class="next" href="index.html"><span>Volver</span><strong>Inicio →</strong></a>
+  </div>
+</nav>
+
+<footer class="footer">
+  <div class="wrap">
+    <h3>La pieza vale porque viene del monte, y el monte vale porque produce la fibra.</h3>
+    <div class="foot-links">
+      <a href="index.html">Inicio</a><a href="ganaderia.html">Ganadería</a><a href="apicultura.html">Apicultura</a>
+    </div>
+    <div class="foot-base">
+      <span>© Conservación Productiva — Gran Paisaje Chaco-Pantanal</span>
+      <span>El bosque en pie vale más que el bosque derribado.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
